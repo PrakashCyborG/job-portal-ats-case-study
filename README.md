@@ -2,7 +2,7 @@
 
 > A recruitment platform connecting job seekers and companies, with a resume builder, ATS resume scan, interview scheduling and paid company subscriptions.
 
-**My role:** Laravel developer: backend, Razorpay billing and dashboards. Built at ECareerPluz (2026).
+**My role:** Laravel developer: backend, Razorpay billing and dashboards. Built at ECareerPluz.
 **Scale:** ~18 Eloquent models · 30 controllers · 21 migrations
 
 ## Tech stack
@@ -16,8 +16,8 @@ Laravel 12 · PHP 8.2 · MySQL · Razorpay · maatwebsite/excel · dompdf
 
 ---
 
-### 📝 About this repository
+## About this repository
 
-This is a **case study**. The source code belongs to the company and client I built it for, so it isn't published here. This page describes my role, the architecture and the features. I can walk through the design and code in an interview.
+This is a case study. The source code belongs to the company and client I built it for, so it isn't published here. This page describes my role, the architecture and the features. I'm happy to talk through the design in an interview.
 
 Built by [Prakash Raj](https://github.com/PrakashCyborG) · [Portfolio](https://prakashraj-web-developer.netlify.app) · [LinkedIn](https://www.linkedin.com/in/prakash-raj-5b2046419)
